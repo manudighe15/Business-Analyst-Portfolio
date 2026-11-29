@@ -1,0 +1,18 @@
+Summary,Issue Type,Description,Priority,Labels
+Assign expiry actions,Story,"As Operations, I need to assign expiry actions so expiry risks are controlled. Acceptance: Owner and due time mandatory.",High,BR-01
+Track corrective actions,Story,"As Operations, I need to track corrective actions so expiry risks are controlled. Acceptance: Open, completed and verified states.",High,BR-02
+Define action deadlines,Story,"As Compliance, I need to define action deadlines so expiry risks are controlled. Acceptance: Deadline from approved category rule.",High,BR-03
+Escalate overdue actions,Story,"As Operations, I need to escalate overdue actions so expiry risks are controlled. Acceptance: Overdue actions visible to manager.",High,BR-04
+Cross-store visibility,Story,"As Regional, I need to cross-store visibility so expiry risks are controlled. Acceptance: Regional access limited to assigned stores.",High,BR-05
+Minimise administrative effort,Story,"As Store, I need to minimise administrative effort so expiry risks are controlled. Acceptance: No duplicate product entry where feasible.",High,BR-06
+Track product batches and date type,Story,"As Compliance, I need to track product batches and date type so expiry risks are controlled. Acceptance: Same SKU supports multiple batches.",High,BR-07
+Identify expiry risks,Story,"As Compliance, I need to identify expiry risks so expiry risks are controlled. Acceptance: Rules distinguish use-by and best-before.",High,BR-08
+Support approved markdowns,Story,"As Finance, I need to support approved markdowns so expiry risks are controlled. Acceptance: Manager approval; no automatic POS price change.",High,BR-09
+Verify stock removal,Story,"As Compliance, I need to verify stock removal so expiry risks are controlled. Acceptance: Quantity, actor, time and verification recorded.",High,BR-10
+Classify wastage,Story,"As Finance, I need to classify wastage so expiry risks are controlled. Acceptance: Reason, quantity and cost recorded.",High,BR-11
+Maintain audit trail,Story,"As Compliance, I need to maintain audit trail so expiry risks are controlled. Acceptance: Changes retain actor and timestamp.",High,BR-12
+Manage access,Story,"As IT, I need to manage access so expiry risks are controlled. Acceptance: Employee, manager, regional roles enforced.",High,BR-13
+Maintain continuity,Story,"As IT, I need to maintain continuity so expiry risks are controlled. Acceptance: Controlled paper fallback and reconciliation.",High,BR-14
+Import product master data,Story,"As IT, I need to import product master data so expiry risks are controlled. Acceptance: Reject invalid rows; no duplicate SKU.",Medium,BR-15
+Train employees,Story,"As Operations, I need to train employees so expiry risks are controlled. Acceptance: Training recorded before go-live.",High,BR-16
+Measure performance,Story,"As Data, I need to measure performance so expiry risks are controlled. Acceptance: Consistent KPI definitions and completeness checks.",High,BR-17
