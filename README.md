@@ -10,6 +10,16 @@ Welcome! I am a Master of Business Analytics graduate with practical retail mana
 
 Additional projects will be added as they are prepared for public sharing.
 
+## Forage Job Simulations
+
+| Organisation | Programme | Completed |
+|---|---|---|
+| BCG | Introduction to Strategy Consulting | 15 October 2026 |
+| Tata | GenAI Powered Data Analytics | 19 April 2026 |
+| Deloitte Australia | Cyber | 11 April 2026 |
+
+[View simulation details](02-Forage-Simulations/README.md). These are completed virtual job simulations, not employment experience.
+
 ## Skills
 
 - Business analysis: stakeholder engagement, requirements elicitation, scope and prioritisation, AS-IS / TO-BE modelling, acceptance criteria and UAT planning.
